@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia Prático de Rotina Saudável e Organização</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 10px 30px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      max-width: 340px;
+      background: var(--accent);
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 16px 24px;
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      color: #e2e8f0;
+    }
+
+    li:last-child {
+      border-bottom: none;
+    }
+
+    li::before {
+      content: "✓ ";
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .price-box {
+      text-align: center;
+    }
+
+    .price {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 10px 0 6px;
+    }
+
+    .price-note {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .disclaimer {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 18px;
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 16px 0 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Produto Digital • Acesso Imediato</span>
+      <h1>Guia Prático de Rotina Saudável e Organização</h1>
+      <p class="subtitle">
+        Um material simples e direto com checklists semanais, rastreador de hábitos e planejamento diário para te ajudar a manter constância sem complicação.
+      </p>
+      <a href="#comprar" class="btn">Quero o meu guia por R$ 19,90</a>
+    </header>
+
+    <section class="card">
+      <h2>O que você vai receber</h2>
+      <ul>
+        <li>Checklist semanal de organização da rotina</li>
+        <li>Rastreador diário de hidratação e hábitos básicos</li>
+        <li>Modelo simples de planejamento de refeições e lanches</li>
+        <li>Dicas práticas para manter o foco ao longo da semana</li>
+        <li>Acesso digital em PDF para usar no celular ou imprimir</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Para quem é este material?</h2>
+      <p style="color: #e2e8f0;">
+        Ideal para quem quer sair da desorganização e construir uma rotina mais equilibrada no dia a dia com metas simples e fáceis de acompanhar.
+      </p>
+    </section>
+
+    <section id="comprar" class="card price-box">
+      <h2>Comece a organizar a sua rotina hoje</h2>
+      <div class="price">R$ 19,90</div>
+      <p class="price-note">Pagamento único • Entrega digital pela Kiwify</p>
+      <!-- SUBSTITUA O LINK ABAIXO PELO SEU LINK DE CHECKOUT DA KIWIFY -->
+      <a href="https://pay.kiwify.com.br/SEU-LINK-AQUI" class="btn" target="_blank" rel="noopener noreferrer">
+        Comprar agora
+      </a>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Aviso importante:</strong> Este material tem caráter exclusivamente informativo e de organização pessoal. Não é uma dieta nem um programa médico, e não substitui o acompanhamento de um médico, nutricionista ou profissional de educação física.
+    </div>
+
+    <footer>
+      © 2026 Guia Prático de Rotina Saudável e Organização. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>
